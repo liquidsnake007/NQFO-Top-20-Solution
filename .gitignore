@@ -1,0 +1,18 @@
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Environment folders
+.venv/
+venv/
+
+# Model/training artifacts
+catboost_info/
+
+# Common outputs
+submission.csv
+backtest_results.csv
+
+# OS/editor junk
+.DS_Store
+Thumbs.db
